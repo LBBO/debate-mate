@@ -13,7 +13,7 @@ importers:
         version: '@jsr/gabriel__ts-pattern@5.9.2'
       '@ncdai/react-wheel-picker':
         specifier: ^1.2.2
-        version: 1.2.3(react@19.3.1)
+        version: 1.2.4(react@19.3.1)
       '@radix-ui/react-dialog':
         specifier: ^1.1.15
         version: 1.3.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -107,7 +107,7 @@ importers:
         version: 14.6.15(@testing-library/dom@10.4.2)
       '@trivago/prettier-plugin-sort-imports':
         specifier: 7.0.0
-        version: 7.0.0(prettier@3.10.2)
+        version: 7.0.0(prettier@3.10.3)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -136,11 +136,11 @@ importers:
         specifier: 1.97.0
         version: 1.97.0
       prettier:
-        specifier: 3.10.2
-        version: 3.10.2
+        specifier: 3.10.3
+        version: 3.10.3
       prettier-plugin-tailwindcss:
         specifier: 0.8.1
-        version: 0.8.1(@trivago/prettier-plugin-sort-imports@7.0.0(prettier@3.10.2))(prettier@3.10.2)
+        version: 0.8.1(@trivago/prettier-plugin-sort-imports@7.0.0(prettier@3.10.3))(prettier@3.10.3)
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -403,8 +403,8 @@ packages:
   '@jsr/gabriel__ts-pattern@5.9.2':
     resolution: {integrity: sha512-ocsUYl4h+OX6jGH0kmn9g1CesE4/ODGeBbWLCWeW2srWq56f98XCjfg1EK8fp+8h8LrODxoZYJlxz/LP2lsl9A==, tarball: https://npm.jsr.io/~/11/@jsr/gabriel__ts-pattern/5.9.2.tgz}
 
-  '@ncdai/react-wheel-picker@1.2.3':
-    resolution: {integrity: sha512-TQjDfuDH9Ss7sgacSRPnakqWfkR8E1w6g7Pkt7bTYX35SfdHbGSzC8g/lXKFeMyNIikOWD9wC3uFPLy+Ui/R0g==}
+  '@ncdai/react-wheel-picker@1.2.4':
+    resolution: {integrity: sha512-yLVzzQVWPmSQfmEy1DHylfDhucslIj9VnwAJRpP4OOJQsx/ChHeU8ErSZ3tsom8cCEqW40efexfXe695RiDyew==}
     peerDependencies:
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc
 
@@ -2457,8 +2457,8 @@ packages:
       prettier-plugin-svelte:
         optional: true
 
-  prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3021,7 +3021,7 @@ snapshots:
 
   '@jsr/gabriel__ts-pattern@5.9.2': {}
 
-  '@ncdai/react-wheel-picker@1.2.3(react@19.3.1)':
+  '@ncdai/react-wheel-picker@1.2.4(react@19.3.1)':
     dependencies:
       react: 19.3.1
 
@@ -4208,7 +4208,7 @@ snapshots:
     dependencies:
       '@testing-library/dom': 10.4.2
 
-  '@trivago/prettier-plugin-sort-imports@7.0.0(prettier@3.10.2)':
+  '@trivago/prettier-plugin-sort-imports@7.0.0(prettier@3.10.3)':
     dependencies:
       '@babel/generator': 7.29.17
       '@babel/parser': 7.29.17
@@ -4216,7 +4216,7 @@ snapshots:
       javascript-natural-sort: 0.7.1
       minimatch: 11.0.10
       parse-imports-exports: 0.2.4
-      prettier: 3.10.2
+      prettier: 3.10.3
 
   '@types/aria-query@5.0.4': {}
 
@@ -4704,13 +4704,13 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  prettier-plugin-tailwindcss@0.8.1(@trivago/prettier-plugin-sort-imports@7.0.0(prettier@3.10.2))(prettier@3.10.2):
+  prettier-plugin-tailwindcss@0.8.1(@trivago/prettier-plugin-sort-imports@7.0.0(prettier@3.10.3))(prettier@3.10.3):
     dependencies:
-      prettier: 3.10.2
+      prettier: 3.10.3
     optionalDependencies:
-      '@trivago/prettier-plugin-sort-imports': 7.0.0(prettier@3.10.2)
+      '@trivago/prettier-plugin-sort-imports': 7.0.0(prettier@3.10.3)
 
-  prettier@3.10.2: {}
+  prettier@3.10.3: {}
 
   pretty-bytes@6.1.1: {}
 
